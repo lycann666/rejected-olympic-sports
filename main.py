@@ -20,6 +20,9 @@ Why it meets the judge's criteria:
 import os
 import sys
 
+# Gate pick (#5, 16/20): synchronised swimming is a team event, so a solo
+# version is absurd on its face — and "zero teammates left to blame" lands
+# the joke in the last words.
 LINE = "Solo Synchronised Swimming: one swimmer, four judges, and zero teammates left to blame."
 
 
